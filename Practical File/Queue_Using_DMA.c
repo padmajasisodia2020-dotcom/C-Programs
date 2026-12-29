@@ -5,7 +5,6 @@ struct Node {
     int data;
     struct Node *next;
 };
-
 struct Queue {
     struct Node *front;
     struct Node *rear;
